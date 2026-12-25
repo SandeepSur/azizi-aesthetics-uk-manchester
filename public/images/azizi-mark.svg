@@ -1,0 +1,11 @@
+<svg width="220" height="280" viewBox="0 0 220 280" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <g id="face">
+    <path d="M126 18C104 20 82 38 74 68C68 90 66 106 54 122C46 132 45 140 56 144C62 146 65 152 62 158C59 164 65 168 72 170C70 178 75 184 84 185C92 186 96 196 96 212C96 232 110 250 132 262" stroke="#B8164A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M78 104C86 100 96 102 102 108" stroke="#B8164A" stroke-width="1.8" stroke-linecap="round"/>
+    <path d="M84 118C90 120 96 119 101 116" stroke="#B8164A" stroke-width="1.8" stroke-linecap="round"/>
+  </g>
+  <g id="butterfly">
+    <path d="M44 86C39 74 26 68 20 73C15 78 21 88 33 90C25 93 22 102 28 106C34 109 41 100 44 92C47 100 54 109 60 106C66 102 63 93 55 90C67 88 73 78 68 73C62 68 49 74 44 86Z" fill="#B8164A"/>
+    <path d="M44 78V100" stroke="#7A0F33" stroke-width="1.6" stroke-linecap="round"/>
+  </g>
+</svg>
